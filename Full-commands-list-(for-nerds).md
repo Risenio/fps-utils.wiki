@@ -1,4 +1,4 @@
-### The Full list of commands & their explanation.
+### The list of _almost_ all commands & information about 'em.
 ***
 
 - Modes: Sets the current presets optimization to \<num\>; \<num\> can be:
