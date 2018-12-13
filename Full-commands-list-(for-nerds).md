@@ -2,10 +2,10 @@
 ***
 
 - Modes: Sets the current presets optimization to \<num\>; \<num\> can be:
-  - `0`, `off`: Turns off preset optimization.
-  - `1`, `one`: Activates hiding all effects
-  - `2`, `two`: Activates hiding players' skills, their effects, projectiles, damage numbers
-  - `3`, `three`: Activates hiding all players & their skills, effects, projectiles, damage numbers.
+  - `0` \| `off`: Turns off preset optimization.
+  - `1` \| `one`: Activates hiding all effects
+  - `2` \| `two`: Activates hiding players' skills, their effects, projectiles, damage numbers
+  - `3` \| `three`: Activates hiding all players & their skills, effects, projectiles, damage numbers.
 
 - Hit: Sets the current hit effect to \<hxa\>; \<hxa\> can be:
   - `me`: Turns off showing own skill hit effect.
