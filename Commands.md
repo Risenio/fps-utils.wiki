@@ -1,5 +1,3 @@
-## Commands
-
 **Note:** To start the command, you can either start it in any channel by adding `!` prefix, or `/!`, or by just going to proxy channel `/8` where the prefix `!` must be ignored.
 
 ***
