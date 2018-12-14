@@ -2,4 +2,4 @@
 
 ... that's it.
 
-Moar links at the right Navigation bar if you want.
+Moar links at the right Navigation bar.
