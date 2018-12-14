@@ -2,4 +2,4 @@
 
 ... that's it.
 
-More links at the right Navigation bar.
+More links at the right navigation bar.
