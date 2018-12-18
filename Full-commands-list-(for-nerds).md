@@ -56,5 +56,5 @@
   - `hide <b>`: adds or removes to the Screen-Abns blacklist. \<v\> is the item id.
 
 - GUI: It has these & much more, not need to bother with details, these are important ones you should know:
-  - `gui npcsearch <name>`: if \<name\> exist, it will show a list of available npcs with that name, be aware, names are case-sensitive due to that huge amount of npcs.
-  - `gui npc <letters>`: if \<letters\> exist, it will show a list of available npcs with names that starts with that letters, letters are case-sensitive, you know why.
+  - `gui npc <letterx>`: Will show a list of available npcs that has that letterx in their names, be aware, names are case-sensitive due to that huge amount of npcs.
+  - `gui npcsearch <letters>`: if \<letters\> exist, it will show a list of available npcs with names that **starts with** that letters, letters are case-sensitive.
