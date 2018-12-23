@@ -58,3 +58,4 @@
 - GUI: It has these & much more, not need to bother with details, these are important ones you should know:
   - `gui npc <letterx>`: Will show a list of available npcs that has that letterx in their names, be aware, names are case-sensitive due to that huge amount of npcs.
   - `gui npcsearch <letters>`: if \<letters\> exist, it will show a list of available npcs with names that **starts with** that letters, letters are case-sensitive.
+- Fishing: if enabled, Prevent All npcs that has effects/not important/npcs related to fishing from appearing, which greatly increase fps.
