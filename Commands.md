@@ -26,5 +26,6 @@
 | `monsterdeathani`|             N/A            |`!fps monsterdeathani`| Triggers NPCs death animation |
 |   `screenabns`   |       N/A \| `hide arg`    |`!fps screenabns`     | Triggers Dizziness effects |
 | `fish`\|`fishing`|             N/A            |`!fps fishing`        | Triggers Fishing mode |
+|    `pvptraps`    |             N/A            |`!fps pvptraps`       | Triggers PvpTraps mode |
 ****
-#### Additional command & explanation _if needed_ can be found in next page, check the Navigation bar at the right.
+#### Additional command & explanation _if needed_ can be found in next page, check the Navigation bar at the right(or bottom if you're using phone).
