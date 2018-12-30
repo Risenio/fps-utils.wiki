@@ -1,5 +1,7 @@
 **Note:** To start the command, you can either start it in any channel by adding `!` prefix, or `/!`, or by just going to proxy channel `/8` where the prefix `!` must be ignored.
 
+#### For commands... you only need one important: `!fps gui` as you can find everything inside **gui**, really.
+
 ***
 |    Command(s)    |         Argument(s)        |      Example         |   Details    |
 |      :---        |            :---:           |        :---:         |---:          |
