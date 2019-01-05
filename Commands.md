@@ -16,7 +16,7 @@
 |`summons` \|`sums`|      `other`\| `me`        |`!fps sums me`        | Triggers Hide Blacklist Summons |
 |`skill` \|`skills`|  `blacklist`\| Class `arg` |`!fps skill blacklist`| Triggers Hide Classes |
 |  `npc` \|`npcs`  |      N/A \| `hide arg`     |`!fps npc`            | Triggers Hide Npcs |
-|      `hit`       | `me` \| `other` \| `damage`|`!fps hit me`         | Triggers Hit mode |
+|      `hit`       | `me` \| `other` \| `damage` \| `all`|`!fps hit me`         | Triggers Hit mode |
 |    `firework`    |             N/A            |`!fps firework`       | Triggers Dragon Fireworks |
 |`abn`\| `abnormal`|`all`\|`blacklist arg arg2` |`!fps abn blacklist`  | Triggers Hiding all Abns |
 |       `proj`     |`all`\|`blacklist arg arg2` |`!fps proj all`       | Triggers Hiding all Projs |
