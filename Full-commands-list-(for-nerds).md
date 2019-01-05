@@ -8,9 +8,10 @@
   - `3` \| `three`: Activates hiding all players & their skills, effects, projectiles, damage numbers.
 
 - Hit: Sets the current hit effect to \<hxa\>; \<hxa\> can be:
-  - `me`: Turns off showing own skill hit effect.
+  - `me`: Turns off showing own (Self) skill hit effect.
   - `other`: Turns off showing other players skill hit effect.
   - `damage`: Turns off showing damage numbers.
+  - `all`: Turns off show all kind of hit effects (Includes all above 3).
 
 - Fireworks: If enabled, Prevent dragon fireworks from showing in your client. (the barrel and the flying thingy).
 
