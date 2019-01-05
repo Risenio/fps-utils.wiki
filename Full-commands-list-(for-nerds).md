@@ -11,7 +11,7 @@
   - `me`: Turns off showing own (Self) skill hit effect.
   - `other`: Turns off showing other players skill hit effect.
   - `damage`: Turns off showing damage numbers.
-  - `all`: Turns off show all kind of hit effects (Includes all above 3).
+  - `all`: Turns off showing all kind of hit effects (Includes all above 3).
 
 - Fireworks: If enabled, Prevent dragon fireworks from showing in your client. (the barrel and the flying thingy).
 
