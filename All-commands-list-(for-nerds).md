@@ -59,5 +59,4 @@
 - GUI: It has these & much more, not need to bother with details, these are important ones you should know:
   - `gui npc <letterx>`: Will show a list of available npcs that has that letterx in their names, be aware, names are case-sensitive due to that huge amount of npcs.
   - `gui npcsearch <letters>`: if \<letters\> exist, it will show a list of available npcs with names that **starts with** that letters, letters are case-sensitive.
-- Fishing: if enabled, Hides npcs that has effects/not important/invisible npcs related to fishing from appearing, which *should* greatly increase fps, and prevent the lag each time you throw your rod/catch a fish.
 - PvpTraps: By Default, the pvp traps are projectiles, so activating hide all projectiles or fps mode 2+ will auto hide all projectiles(which will hide the traps too). With this option enabled, it will prevent the pvp traps from getting hidden by all projectiles option.
