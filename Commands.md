@@ -28,5 +28,6 @@
 | `monsterdeathani`|             N/A            |`!fps monsterdeathani`| Toggles NPCs death animation |
 |   `screenabns`   |       N/A \| `hide arg`    |`!fps screenabns`     | Toggles Dizziness effects |
 |    `pvptraps`    |             N/A            |`!fps pvptraps`       | Toggles PvpTraps mode |
+| `pet`\| `servant`|            `me`            |`!fps pets me`        | Toggles Hide pets/servants |
 ****
 #### Additional command & explanation _if needed_ can be found in next page, check the Navigation bar at the right(or bottom if you're using phone).
