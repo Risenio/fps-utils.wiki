@@ -1,5 +1,6 @@
 ### The list of _almost_ all commands & information about 'em.
 ***
+I advice you to use Ctrl + F to search for command here, if you don't want to read the whole thing.
 
 - Modes: Sets the current presets optimization to \<num\>; \<num\> can be:
   - `0` \| `off`: Turns off preset optimization.
@@ -60,3 +61,8 @@
   - `gui npc <letterx>`: Will show a list of available npcs that has that letterx in their names, be aware, names are case-sensitive due to that huge amount of npcs.
   - `gui npcsearch <letters>`: if \<letters\> exist, it will show a list of available npcs with names that **starts with** that letters, letters are case-sensitive.
 - PvpTraps: By Default, the pvp traps are projectiles, so activating hide all projectiles or fps mode 2+ will auto hide all projectiles(which will hide the traps too). With this option enabled, it will prevent the pvp traps from getting hidden by all projectiles option.
+- `pet` \| `servant`
+  - `none`: if enabled, Prevent showing any summon for pets from other players.
+  - `me`: if enabled, Prevent showing any summon for pets from self.
+- `guardian`: if enabled, it sets state 2 whenever you enter guardian area, and it re-set old state when you leave he area unless you change it manually to 3 or so.
+- `stream`: if enabled, It stops the messages from appearing in-game, so you don't see any single proxy message when playing. (There will still be note about it in console log though).
