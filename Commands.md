@@ -29,5 +29,7 @@
 |   `screenabns`   |       N/A \| `hide arg`    |`!fps screenabns`     | Toggles Dizziness effects |
 |    `pvptraps`    |             N/A            |`!fps pvptraps`       | Toggles PvpTraps mode |
 | `pet`\| `servant`|            `me`            |`!fps pets me`        | Toggles Hide pets/servants |
+|    `guardian`    |             N/A            |`!fps guardian`       | Toggles Auto State 2 when you enter guardian |
+|    `stream`      |             N/A            |`!fps stream`         | Toggles Stream mode |
 ****
 #### Additional command & explanation _if needed_ can be found in next page, check the Navigation bar at the right(or bottom if you're using phone).
