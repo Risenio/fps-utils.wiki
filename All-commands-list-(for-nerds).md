@@ -37,7 +37,7 @@ I advice you to use Ctrl + F to search for command here, if you don't want to re
 - Own summons: if enabled, Prevent showing any summon for npcs from you.
 
 - Skill: if enabled, Prevent showing any blacklisted skills.
-  - `blacklist`: Toggles on/off for hiding blacklisted skills.
+  - `blacklist`: Toggles on/off for hiding blacklisted skills. (As alternative, there is the command `fps b`, to toggle this option only as shortcut).
   - `class <cla>`: if \<cla\> is a valid class name, it turns on/off showing any skill for that class.
 
 - Npc: if enabled, Prevent showing any blacklisted npc.
