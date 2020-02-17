@@ -66,4 +66,5 @@ I advice you to use Ctrl + F to search for command here, if you don't want to re
   - `me`: if enabled, Prevent showing any summon for pets from self.
 - `guardian`: if enabled, it sets state 2 whenever you enter guardian area, and it re-set old state when you leave he area unless you change it manually to 3 or so.
 - `muteothers`: if enabled, mutes other user's character voice, which includes the 'screams' during skill casting, emote/idle/movement voices, and so on. (PS. doesn't mute the skills voice, this needs mode 2 to be enabled).
+- `petspopup`: if enabled, prevents partners from making those speech pop up balloons.
 - `stream`: if enabled, It stops the messages from appearing in-game, so you don't see any single proxy message when playing. (There will still be note about it in console log though).
