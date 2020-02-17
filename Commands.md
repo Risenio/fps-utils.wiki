@@ -31,6 +31,7 @@
 | `pet`\| `servant`|            `me`            |`!fps pets me`        | Toggles Hide pets/servants |
 |    `guardian`    |             N/A            |`!fps guardian`       | Toggles Auto State 2 when you enter guardian |
 |   `muteothers`   |             N/A            |`!fps muteothers`     | Toggles Muting others character voices |
+|   `petspopup`    |             N/A            |`!fps petspopup`      | Toggles Hide servants popups |
 |    `stream`      |             N/A            |`!fps stream`         | Toggles Stream mode |
 ****
 #### Additional command & explanation _if needed_ can be found in next page, check the Navigation bar at the right(or bottom if you're using phone).
