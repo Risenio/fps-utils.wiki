@@ -20,7 +20,7 @@ I advice you to use Ctrl + F to search for command here, if you don't want to re
 
 - Guild-logos `guildlogo`: If enabled, Prevent Guild logos from loading in your client.
 
-- Party `party` | `p`: if enabled, hides everyone but your party members.
+- Party `party` | `p`: if enabled, hides everyone but your party(or raid) members.
 
 - Monsters Death Animation `monsterdeathani`: if enabled, Prevent the death animations for monsters from appearing in your client.
 
