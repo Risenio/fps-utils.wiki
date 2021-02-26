@@ -11,7 +11,7 @@
 | `mode` \| `state`| `0` \| `1` \| `2` \| `3`   |`!fps mode 2`         | Changes FPS Mode. |
 | `hide` \| `show` |    Player\|Class\|Role     |`!fps hide mie`       | Toggles Hide player/class/role  |
 |  `party` \| `p`  |             N/A            |`!fps party`          | Toggles Show party only |
-|      `raid`      |             N/A            |`!fps raid`           | Toggles Auto State 2 when raid gets +18 ppls |
+|      `raid`      |             N/A            |`!fps raid`           | Toggles Auto State 2 when party is raid |
 |      `list`      |             N/A            |`!fps list`           | Prints hidden lists |
 |`summons` \|`sums`|      `other`\| `me`        |`!fps sums me`        | Toggles Hide Blacklist Summons |
 |`skill` \|`skills`|  `blacklist`\| Class `arg` |`!fps skill blacklist`| Toggles Hide Classes |
