@@ -1,6 +1,6 @@
 ### The list of _almost_ all commands & information about 'em.
 ***
-I advice you to use Ctrl + F to search for command here, if you don't want to read the whole thing.
+I recommend you to use Ctrl + F to search for command here, if you don't want to read the whole thing.
 
 - Modes `m` | `mod` | `mode` | `state`: Sets the current presets optimization to \<num\>; \<num\> can be:
   - `0` \| `off`: Turns off preset optimization.
@@ -28,7 +28,7 @@ I advice you to use Ctrl + F to search for command here, if you don't want to re
 
 - Npc zoom-ins `npczoom`: if enabled, Prevent the annoying auto camera zoom-in on npcs, in others words, it blocks the Action-scripts for all npcs except teleportal ones.
 
-- Raid auto state `raid`: if enabled, Automatically change mode to 2 as soon as your party gets 18 members or above, and auto revert back(if you didn't change it manually) to last mode when it drops below 18.
+- Raid auto state `raid`: if enabled, Automatically change mode to 2 as soon as your party becomes a Raid, and auto revert back(if you didn't change it manually) to last mode when you leave the raid.
 
 - List `list`: Prints out list of hidden players, classes, and roles.
 
